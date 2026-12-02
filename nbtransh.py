@@ -80,7 +80,7 @@ Change settings:
 %set auto_target_lang <language> - Change the target language
 %set max_history_length <number> - Change the max history length
 """
-__version__ = "1.9.0"
+__version__ = "2.2.0"
 
 import os
 import sys
@@ -117,6 +117,7 @@ except ImportError:
     sys.exit(1)
 # ===== 新增：加载配置 =====
 CONFIG_FILE = Path(__file__).parent / "settings.json"
+python_version = platform.python_version()
 
 def load_config():
     """加载配置文件，不存在则创建默认"""
@@ -524,6 +525,9 @@ def main():
         repl()
         return
     if args.show_config:
+        print(f"Platform: {platform.system()}")
+        print(f"Python version: {python_version}")
+        print(f"")
         for k, v in CONFIG.items():
             print(f"  {k}: {v}")
         return
