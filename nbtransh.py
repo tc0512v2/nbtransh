@@ -22,7 +22,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 """
 
-HELP = """Cmd syntax:
+HELP = """Command line tools:
+nbtransh [-h|--help]     print help text
+         [-v|--version]  print version
+         [--repl]        start REPL
+         [-c]            translate a simple sentence without entering REPL
+         [--show-config] show configurations of nbtransh
+
+Cmd syntax:
 text --from_lang>to_lang
 if you wrote the text in a `.txt` file,you can also run
 $file_name --from_lang>to_lang
@@ -80,7 +87,7 @@ Change settings:
 %set auto_target_lang <language> - Change the target language
 %set max_history_length <number> - Change the max history length
 """
-__version__ = "2.2.0"
+__version__ = "2.3.0"
 
 import os
 import sys
