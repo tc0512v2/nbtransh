@@ -4,23 +4,23 @@ python交互式翻译器
 ## 下载
 ### Windows PowerShell
 ```powershell
-curl -O https://github.com/tc0512v2/nbtransh/releases/download/v2.3.0/install_for_windows.ps1
+curl -O https://github.com/tc0512v2/nbtransh/releases/download/v2.4.0/install_for_windows.ps1
 # 右键 PowerShell 以管理员身份运行，然后执行
 Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 .\install_for_windows.ps1
 ```
 ### Linux
 ```bash
-curl -fsSL https://github.com/tc0512v2/nbtransh/releases/download/v2.3.0/install_for_linux.sh | bash
+curl -fsSL https://github.com/tc0512v2/nbtransh/releases/download/v2.4.0/install_for_linux.sh | bash
 ```
 ### MacOs
 ```zsh
-curl -O https://github.com/tc0512v2/nbtransh/releases/download/v2.3.0/install_for_MacOs.sh
+curl -O https://github.com/tc0512v2/nbtransh/releases/download/v2.4.0/install_for_MacOs.sh
 ./install_for_MacOs.sh
 ```
 ### Termux on Android
 ```bash
-curl -fsSL https://github.com/tc0512v2/nbtransh/releases/download/v2.3.0/install_for_termux_on_android.sh | bash
+curl -fsSL https://github.com/tc0512v2/nbtransh/releases/download/v2.4.0/install_for_termux_on_android.sh | bash
 ```
 ### iOS
 1. App Store下载UTM
@@ -34,6 +34,12 @@ https://ubuntu.com/download/server/thank-you?version=26.04&architecture=arm64&lt
 6. 运行Linux的安装脚本
 
 ## 使用方法
+### 命令行工具
+nbtransh [-h|--help]     帮助文档
+         [-v|--version]  版本号
+         [--repl]        启动REPL
+         [-c]            在终端翻译一个简单句子
+         [--show-config] 输出设置
 ### 基本信息
 `license`显示开源许可证
 `?`输出帮助信息
