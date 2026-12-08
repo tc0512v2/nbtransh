@@ -87,7 +87,7 @@ Change settings:
 %set auto_target_lang <language> - Change the target language
 %set max_history_length <number> - Change the max history length
 """
-__version__ = "2.4.0"
+__version__ = "2.5.0"
 
 import os
 import sys
@@ -525,6 +525,7 @@ def main():
     parser.add_argument('--version', '-v', action='version', version=f"%(prog)s {__version__}")    
     parser.add_argument('--repl', action='store_true', help='Start REPL')
     parser.add_argument('--show-config', action='store_true', help='Show nbtransh\'s configuration')
+    parser.add_argument('--show-hist', action='store_true', help='Show nbtransh\'s translate history')
     parser.add_argument('-c', action='store_true', help='Translate a simple sentence in the command line')
     parser.add_argument('sentence', nargs='?', help='The sentence which you want to translate, along with `-c` argument')
     args = parser.parse_args()
@@ -538,6 +539,10 @@ def main():
         for k, v in CONFIG.items():
             print(f"  {k}: {v}")
         return
+    if args.show_hist:
+        histfile = os.path.join(get_history_file_path())
+        with open(histfile, 'r', encoding='utf-8') as f:
+            print(f.read())
     elif args.c:
         if not args.sentence:
             parser.error("`-c` argument needs a sentence argument, for example: `nbtransh -c '你好，世界！ --zh>en'`")
