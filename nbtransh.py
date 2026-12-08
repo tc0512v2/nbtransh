@@ -28,6 +28,7 @@ nbtransh [-h|--help]     print help text
          [--repl]        start REPL
          [-c]            translate a simple sentence without entering REPL
          [--show-config] show configurations of nbtransh
+         [--show-hist]   show translate history of nbtransh
 
 Cmd syntax:
 text --from_lang>to_lang
